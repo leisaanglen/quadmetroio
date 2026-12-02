@@ -36,10 +36,28 @@ void alternate_sum() {
     (void)acc;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int hidden_prism();
-extern "C" void amber_thorn();
-extern "C" void vivid_grove();
-extern "C" void golden_cove();
+extern "C" void radiant_marble();
+extern "C" void mellow_vale();
 extern "C" void subtle_meadow();
 
 int main() {
@@ -47,9 +65,10 @@ int main() {
     text_length();
     binomial_small();
     alternate_sum();
-    amber_thorn();
-    vivid_grove();
-    golden_cove();
+    vector_reverse();
+    count_spaces();
+    radiant_marble();
+    mellow_vale();
     subtle_meadow();
     return hidden_prism();
 }
