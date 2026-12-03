@@ -55,10 +55,26 @@ void count_spaces() {
     (void)spaces;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int hidden_prism();
-extern "C" void radiant_marble();
-extern "C" void mellow_vale();
-extern "C" void subtle_meadow();
+extern "C" void brisk_boulder();
+extern "C" void prime_crescent();
+extern "C" void golden_haven();
 
 int main() {
     text_contains();
@@ -67,8 +83,10 @@ int main() {
     alternate_sum();
     vector_reverse();
     count_spaces();
-    radiant_marble();
-    mellow_vale();
-    subtle_meadow();
+    count_bits();
+    product_range();
+    brisk_boulder();
+    prime_crescent();
+    golden_haven();
     return hidden_prism();
 }
